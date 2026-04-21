@@ -1,0 +1,65 @@
+/* Deep Ocean & Pink Theme Variables */
+:root {
+    --deep-navy: #132440;
+    --royal-blue: #16476A;
+    --teal-accent: #3B9797;
+    --pink-highlight: #FDB5CE;
+    --off-white: #f8fafc;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--deep-navy);
+    color: var(--off-white);
+}
+
+/* Glassmorphism: Deep blue tint with Teal borders */
+.glass {
+    background: rgba(22, 71, 106, 0.4); /* Royal Blue tint */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(59, 151, 151, 0.3); /* Teal border */
+    border-radius: 1rem;
+}
+
+/* Subtle Tilt Animation */
+@keyframes tilt {
+    0%, 50%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(1deg); }
+    75% { transform: rotate(-1deg); }
+}
+
+.animate-tilt {
+    animation: tilt 10s infinite linear;
+}
+
+/* Custom Scrollbar - Themed with Navy, Teal, and Pink */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--deep-navy);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--royal-blue);
+    border-radius: 10px;
+    border: 2px solid var(--deep-navy);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--teal-accent);
+}
+
+/* Utility for text selection */
+::selection {
+    background-color: var(--pink-highlight);
+    color: var(--deep-navy);
+}
+
+/* Component specific helpers for your HTML */
+.text-accent { color: var(--teal-accent); }
+.text-highlight { color: var(--pink-highlight); }
+.btn-primary { background-color: var(--teal-accent); color: white; }
+.btn-primary:hover { background-color: var(--pink-highlight); color: var(--deep-navy); }
